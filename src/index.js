@@ -11,7 +11,7 @@
  *   console.log(result.results);
  */
 
-const { tokenize }         = require('./lexer');
+const { tokenize }         = require('./lexer/logLexer');
 const { executeQuery }     = require('./queryEngine');
 const { buildFullStats }   = require('./queryEngine');
 const { toCSV, toJSON, toReport } = require('./exporter');

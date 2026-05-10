@@ -3,7 +3,7 @@
  * Run: node test.js
  */
 
-const { tokenize, validateIP } = require('./src/lexer');
+const { tokenize, validateIP } = require('./src/lexer/logLexer');
 const { parse, ParseError }    = require('./src/parser');
 const { executeQuery }         = require('./src/queryEngine');
 const { toCSV, toJSON }        = require('./src/exporter');

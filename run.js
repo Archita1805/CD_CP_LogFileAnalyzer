@@ -14,7 +14,7 @@
 
 const readline    = require('readline');
 const fs          = require('fs');
-const { tokenize }     = require('./src/lexer');
+const { tokenize }     = require('./src/lexer/logLexer');
 const { parse }        = require('./src/parser');
 const { executeQuery } = require('./src/queryEngine');
 
